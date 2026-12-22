@@ -4,10 +4,12 @@
   "body": "",
   "direct": [
     {
-      "id": 2,
-      "title": "",
-      "body": "",
-      "to": []
+      "id": 3,
+      "title": "測試",
+      "body": "成功",
+      "to": [
+        "PC3M-34JS"
+      ]
     }
   ]
 }
