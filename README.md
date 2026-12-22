@@ -8,6 +8,6 @@
 
 ## 下載
 
-最新版：[Nookle 1.2 Beta](Nookle-v1.2-Beta.apk)（Android 8 以上）
+最新版：[Nookle 1.2 Beta](Nookle-v1.2-Beta.apk)（Android 6 以上）
 
 [隱私權政策](PRIVACY.md)
