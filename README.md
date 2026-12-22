@@ -6,4 +6,8 @@
 - 可以加自己的提醒和備註，快到期會通知
 - 可以選擇連接 Google 帳號，把提醒、備註、打勾和設定自動備份到自己的 Google 雲端硬碟
 
+## 下載
+
+最新版：[Nookle 1.2 Beta](Nookle-v1.2-Beta.apk)（Android 8 以上）
+
 [隱私權政策](PRIVACY.md)
