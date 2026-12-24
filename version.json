@@ -1,8 +1,8 @@
 {
-  "versionCode": 62,
-  "versionName": "1.2 Beta",
-  "apk": "https://raw.githubusercontent.com/nookle-app/nookle/main/Nookle-v1.2-Beta.apk",
-  "sha256": "ca76048777f5fdff55320b2b548e8f8ef244e988ec22738710c00f1181f3d14e",
-  "size": 729406,
-  "notes": "不用再貼金鑰、政大也能用、自動備份到 Google、新增提醒更順手、課程新消息更好找、可以登出、更快收到新版本"
+  "versionCode": 75,
+  "versionName": "1.3 Beta",
+  "apk": "https://raw.githubusercontent.com/nookle-app/nookle/main/Nookle-v1.3-Beta.apk",
+  "sha256": "97ae3da07fc08c65707a2b78a1a81cde8c0be6bff1c4c3b05f1300569cf3e717",
+  "size": 3990537,
+  "notes": "多台裝置自動同步、即時通知、右上角的鈴鐺、看得到公告留言、課程主頁更新、倒數、小工具顏色自己選"
 }
