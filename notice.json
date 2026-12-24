@@ -4,14 +4,6 @@
   "body": "",
   "direct": [
     {
-      "id": 4,
-      "title": "測試",
-      "body": "成功",
-      "to": [
-        "GHW6-FP2W"
-      ]
-    },
-    {
       "id": 5,
       "title": "測試",
       "body": "嗨",
@@ -166,6 +158,14 @@
       "body": "嗨",
       "to": [
         "WQGQ-RPNE"
+      ]
+    },
+    {
+      "id": 24,
+      "title": "還",
+      "body": "喔喔",
+      "to": [
+        "879A-RZX6"
       ]
     }
   ]
