@@ -71,4 +71,4 @@ Nookle 沒有廣告，也沒有使用分析或追蹤工具。
 
 ## 聯絡方式
 
-有問題請寄信到 dannyhao1119ya@gmail.com。請不要在信裡寫密碼。
+有問題請寄信到 nookleappofficial@gmail.com。請不要在信裡寫密碼。
