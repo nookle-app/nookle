@@ -1,8 +1,8 @@
 {
-  "versionCode": 77,
-  "versionName": "1.3.1 Beta",
-  "apk": "https://raw.githubusercontent.com/nookle-app/nookle/main/Nookle-v1.3.1-Beta.apk",
-  "sha256": "32998126841c49829e42034ff69ed6f1ae98b64319520c6b26e7d7e5e52053a8",
-  "size": 3998729,
-  "notes": "修正網路不穩時科目和作業不見、一直停在「同步中…」，列出沒有截止日的作業，可以選擇哪些通知要跳"
+  "versionCode": 98,
+  "versionName": "1.3.2 Beta",
+  "apk": "https://raw.githubusercontent.com/nookle-app/nookle/main/Nookle-v1.3.2-Beta.apk",
+  "sha256": "8d3963d470d64934c68927e406defcafb984493acb77c1032c366d35e7811ee8",
+  "size": 4072457,
+  "notes": "可以看和回覆 Moodle 私人訊息，作業快到期準時提醒，點通知直接打開那一則，老師的排版照原本顯示"
 }
