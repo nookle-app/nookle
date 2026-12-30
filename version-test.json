@@ -1,8 +1,8 @@
 {
-  "versionCode": 98,
-  "versionName": "1.3.2 Beta",
-  "apk": "https://raw.githubusercontent.com/nookle-app/nookle/main/Nookle-v1.3.2-Beta.apk",
-  "sha256": "8d3963d470d64934c68927e406defcafb984493acb77c1032c366d35e7811ee8",
-  "size": 4072457,
-  "notes": "可以看和回覆 Moodle 私人訊息，作業快到期準時提醒，點通知直接打開那一則，老師的排版照原本顯示"
+  "versionCode": 106,
+  "versionName": "1.3.3 Beta",
+  "apk": "https://raw.githubusercontent.com/nookle-app/nookle/main/Nookle-v1.3.3-Beta.apk",
+  "sha256": "ac5afc2da334c2e815405d953495ff73525e6be626032cbe7648a76c5e807d22",
+  "size": 4088841,
+  "notes": "台科大也能用了，老師用表格寫的內容會顯示成表格，課名更清楚，倒數時間更清楚了"
 }
